@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Placement Notice",
+    "category": "Placement",
+    "is_synthetic_demo": true,
+    "notice_text": "Amazon will conduct a placement drive on 22 December 2026 at 10 AM in Seminar Hall 2.\n\nStudents from CSE, ISE and ECE graduating in 2027 with a minimum CGPA of 7.5 and no active backlogs are eligible.\n\nInterested students must register before 18 December 2026 at 5 PM.\n\nStudents must bring their college ID card and updated resume.\n\nRegistration link: https://example.com/register"
+  },
+  {
+    "label": "Examination Notice",
+    "category": "Examination",
+    "is_synthetic_demo": true,
+    "notice_text": "The end semester examination for Natural Language Processing (S7CCSI03) will be conducted on 28 December 2026 at 9:30 AM in Room No. 304.\n\nStudents must bring their hall ticket and college ID card.\n\nDo not bring electronic devices or smartwatches inside the examination hall."
+  },
+  {
+    "label": "Assignment Notice",
+    "category": "Assignment",
+    "is_synthetic_demo": true,
+    "notice_text": "Submit the NLP assignment report on text preprocessing and Named Entity Recognition before 18 December 2026 at 5 PM via https://lms.example.com/nlp-submit.\n\nUpload only a single PDF file and email queries to faculty.nlp@example.edu."
+  },
+  {
+    "label": "Workshop Notice",
+    "category": "Workshop",
+    "is_synthetic_demo": true,
+    "notice_text": "A one-day hands-on workshop on Cloud Computing and Kubernetes will be conducted on 24 December 2026 at 10:30 AM in Main Auditorium.\n\nInterested 7th semester students must register before 20 December 2026 at https://events.example.com/cloud-workshop.\n\nBring your personal laptop and college ID card."
+  },
+  {
+    "label": "Scholarship Notice",
+    "category": "Scholarship",
+    "is_synthetic_demo": true,
+    "notice_text": "Eligible 2027 batch students with at least 75% marks and no active backlogs must submit scholarship applications before 25 December 2026 via https://scholarships.example.gov.in/apply.\n\nBring your Aadhaar card, semester marksheets and income certificate for verification at Academic Block."
+  },
+  {
+    "label": "General Announcement",
+    "category": "General Announcement",
+    "is_synthetic_demo": true,
+    "notice_text": "The Central Library will remain closed on 26 December 2026 due to annual stock verification.\n\nStudents must return overdue books before 24 December 2026. Do not leave personal belongings unattended inside the reading hall."
+  }
+]

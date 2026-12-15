@@ -1,0 +1,273 @@
+{
+  "total_evaluation_cases": 64,
+  "matching_methodology": "Strings are lowercased, whitespace-collapsed, and stripped of trailing punctuation. List items are matched one-to-one using normalized exact matching. Deadlines and event dates compare normalized (type, date, time) tuples. Required actions compare normalized (action, requirement_level) tuples. Single-value eligibility fields report exact-match accuracy across all notices as well as precision/recall/F1 over populated criteria.",
+  "overall_micro_metrics": {
+    "precision": 0.9293,
+    "recall": 0.9246,
+    "f1_score": 0.927,
+    "true_positives": 184,
+    "false_positives": 14,
+    "false_negatives": 15
+  },
+  "field_metrics": {
+    "deadlines": {
+      "precision": 0.8438,
+      "recall": 0.871,
+      "f1_score": 0.8571,
+      "true_positives": 27,
+      "false_positives": 5,
+      "false_negatives": 4
+    },
+    "event_dates": {
+      "precision": 0.7143,
+      "recall": 0.75,
+      "f1_score": 0.7317,
+      "true_positives": 15,
+      "false_positives": 6,
+      "false_negatives": 5
+    },
+    "eligibility": {
+      "precision": 1.0,
+      "recall": 0.9836,
+      "f1_score": 0.9917,
+      "true_positives": 60,
+      "false_positives": 0,
+      "false_negatives": 1
+    },
+    "required_actions": {
+      "precision": 0.94,
+      "recall": 0.9038,
+      "f1_score": 0.9216,
+      "true_positives": 47,
+      "false_positives": 3,
+      "false_negatives": 5
+    },
+    "required_documents": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "true_positives": 19,
+      "false_positives": 0,
+      "false_negatives": 0
+    },
+    "links": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "true_positives": 16,
+      "false_positives": 0,
+      "false_negatives": 0
+    }
+  },
+  "single_value_exact_match_accuracy": {
+    "minimum_cgpa": 1.0,
+    "minimum_percentage": 0.9844,
+    "active_backlogs_allowed": 1.0
+  },
+  "baseline_comparison": {
+    "Keyword-based baseline": {
+      "overall": {
+        "precision": 0.4187,
+        "recall": 0.4271,
+        "f1_score": 0.4229,
+        "true_positives": 85,
+        "false_positives": 118,
+        "false_negatives": 114
+      },
+      "field_metrics": {
+        "deadlines": {
+          "precision": 0.2,
+          "recall": 0.1613,
+          "f1_score": 0.1786,
+          "true_positives": 5,
+          "false_positives": 20,
+          "false_negatives": 26
+        },
+        "event_dates": {
+          "precision": 0.1304,
+          "recall": 0.15,
+          "f1_score": 0.1395,
+          "true_positives": 3,
+          "false_positives": 20,
+          "false_negatives": 17
+        },
+        "eligibility": {
+          "precision": 0.4458,
+          "recall": 0.6066,
+          "f1_score": 0.5139,
+          "true_positives": 37,
+          "false_positives": 46,
+          "false_negatives": 24
+        },
+        "required_actions": {
+          "precision": 0.1351,
+          "recall": 0.0962,
+          "f1_score": 0.1124,
+          "true_positives": 5,
+          "false_positives": 32,
+          "false_negatives": 47
+        },
+        "required_documents": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "true_positives": 19,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "links": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "true_positives": 16,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    "Proposed hybrid approach": {
+      "overall": {
+        "precision": 0.9293,
+        "recall": 0.9246,
+        "f1_score": 0.927,
+        "true_positives": 184,
+        "false_positives": 14,
+        "false_negatives": 15
+      },
+      "field_metrics": {
+        "deadlines": {
+          "precision": 0.8438,
+          "recall": 0.871,
+          "f1_score": 0.8571,
+          "true_positives": 27,
+          "false_positives": 5,
+          "false_negatives": 4
+        },
+        "event_dates": {
+          "precision": 0.7143,
+          "recall": 0.75,
+          "f1_score": 0.7317,
+          "true_positives": 15,
+          "false_positives": 6,
+          "false_negatives": 5
+        },
+        "eligibility": {
+          "precision": 1.0,
+          "recall": 0.9836,
+          "f1_score": 0.9917,
+          "true_positives": 60,
+          "false_positives": 0,
+          "false_negatives": 1
+        },
+        "required_actions": {
+          "precision": 0.94,
+          "recall": 0.9038,
+          "f1_score": 0.9216,
+          "true_positives": 47,
+          "false_positives": 3,
+          "false_negatives": 5
+        },
+        "required_documents": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "true_positives": 19,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "links": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "true_positives": 16,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    }
+  },
+  "failure_examples": [
+    {
+      "case_id": "EX01",
+      "notice_text": "Amazon will conduct a placement drive on 22 December 2026 at 10 AM in Seminar Hall 2. Students from CSE, ISE and ECE branches graduating in 2027 with a minimum CGPA of 7.5 and no active backlogs must register before 18 December 2026 at 5 PM via https://forms.example.com/amazon-drive. Bring your college ID card and updated resume.",
+      "mismatches": [
+        "actions mismatch (expected=[('register before 18 december 2026 at 5 pm via https://forms.example.com/amazon-drive', 'required'), ('bring your college id card', 'instruction')], predicted=[('register before 18 december 2026 at 5 pm via https://forms.example.com/amazon-drive', 'required'), ('bring your college id card and updated resume', 'instruction')])"
+      ],
+      "possible_cause": "Rule-based verb phrase boundaries or dependency attachment differed slightly from exact gold wording."
+    },
+    {
+      "case_id": "EX10",
+      "notice_text": "Upload the DBMS mini-project report on https://lms.college.edu/submit?id=42. Deadline is December 24, 2026 at 05:00 PM.",
+      "mismatches": [
+        "deadlines mismatch (expected=[('submission', '2026-12-24', '17:00')], predicted=[('deadline', '2026-12-24', '17:00')])"
+      ],
+      "possible_cause": "Multi-clause context or implicit temporal cue differed from keyword heuristics."
+    },
+    {
+      "case_id": "EX14",
+      "notice_text": "Last date to register for the AI Hackathon is tomorrow at 6 PM. Fill the form at https://forms.gle/aihack2026.",
+      "mismatches": [
+        "actions mismatch (expected=[('register for the ai hackathon is tomorrow at 6 pm', 'instruction'), ('fill the form at https://forms.gle/aihack2026', 'instruction')], predicted=[('fill the form at https://forms.gle/aihack2026', 'instruction')])"
+      ],
+      "possible_cause": "Rule-based verb phrase boundaries or dependency attachment differed slightly from exact gold wording."
+    },
+    {
+      "case_id": "EX20",
+      "notice_text": "All students are requested to download the application form from http://college.edu/forms/schol.pdf and submit it by 29 December 2026.",
+      "mismatches": [
+        "deadlines mismatch (expected=[('submission', '2026-12-29', '')], predicted=[('application', '2026-12-29', '')])"
+      ],
+      "possible_cause": "Multi-clause context or implicit temporal cue differed from keyword heuristics."
+    },
+    {
+      "case_id": "EX21",
+      "notice_text": "The scholarship portal will accept renewals until 31 December 2026. Final selection interviews take place on 08 January 2027.",
+      "mismatches": [
+        "event_dates mismatch (expected=[('placement', '2027-01-08', '')], predicted=[('other', '2027-01-08', '')])"
+      ],
+      "possible_cause": "Multi-clause context or implicit temporal cue differed from keyword heuristics."
+    },
+    {
+      "case_id": "EX23",
+      "notice_text": "Report at Computer Lab 1 by 9:00 AM on 19 December 2026 for the Operating Systems practical exam.",
+      "mismatches": [
+        "deadlines mismatch (expected=[], predicted=[('deadline', '2026-12-19', '09:00')])",
+        "event_dates mismatch (expected=[('examination', '2026-12-19', '09:00')], predicted=[])"
+      ],
+      "possible_cause": "Multi-clause context or implicit temporal cue differed from keyword heuristics."
+    },
+    {
+      "case_id": "EX32",
+      "notice_text": "Qualcomm will visit campus on 04 January 2027. Apply before 28 December 2026 at https://careers.qualcomm.com/campus.",
+      "mismatches": [
+        "event_dates mismatch (expected=[('placement', '2027-01-04', '')], predicted=[('other', '2027-01-04', '')])"
+      ],
+      "possible_cause": "Multi-clause context or implicit temporal cue differed from keyword heuristics."
+    },
+    {
+      "case_id": "EX33",
+      "notice_text": "The examination scheduled on 16 December 2026 has been postponed to 23 December 2026 due to university elections.",
+      "mismatches": [
+        "event_dates mismatch (expected=[('examination', '2026-12-23', '')], predicted=[('examination', '2026-12-16', ''), ('examination', '2026-12-23', '')])"
+      ],
+      "possible_cause": "Multi-clause context or implicit temporal cue differed from keyword heuristics."
+    },
+    {
+      "case_id": "EX38",
+      "notice_text": "The canteen will operate only from 8 AM to 4 PM on Saturday, 19 December 2026.",
+      "mismatches": [
+        "event_dates mismatch (expected=[('other', '2026-12-19', '')], predicted=[('other', '2026-12-19', '08:00')])"
+      ],
+      "possible_cause": "Multi-clause context or implicit temporal cue differed from keyword heuristics."
+    },
+    {
+      "case_id": "EX40",
+      "notice_text": "Students must upload their resume at https://placements.sit.ac.in/upload and complete profile verification no later than 21/12/2026.",
+      "mismatches": [
+        "deadlines mismatch (expected=[('submission', '2026-12-21', '')], predicted=[('deadline', '2026-12-21', '')])",
+        "actions mismatch (expected=[('upload their resume at https://placements.sit.ac.in/upload', 'required'), ('complete profile verification no later than 21/12/2026', 'required')], predicted=[('upload their resume at https://placements.sit.ac.in/upload and complete profile verification no later than 21/12/2026', 'required')])"
+      ],
+      "possible_cause": "Multi-clause context or implicit temporal cue differed from keyword heuristics."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+NoticeLens Classification Evaluation Report
+============================================
+Selected Algorithm (via validation macro F1): Linear SVM
+Train Size: 420 | Validation Size: 90 | Test Size: 90
+
+Model Comparison on Held-Out Test Set:
+              Algorithm  Accuracy  Precision  Recall  F1-score
+Multinomial Naive Bayes    0.7889     0.8214  0.7889    0.7771
+    Logistic Regression    0.8556     0.8784  0.8556    0.8512
+             Linear SVM    0.8333     0.9167  0.8333    0.8297
+
+Detailed Per-Category Report (Linear SVM):
+                      precision    recall  f1-score   support
+
+           Placement     0.5000    1.0000    0.6667        15
+         Examination     1.0000    0.7333    0.8462        15
+          Assignment     1.0000    1.0000    1.0000        15
+            Workshop     1.0000    1.0000    1.0000        15
+         Scholarship     1.0000    0.9333    0.9655        15
+General Announcement     1.0000    0.3333    0.5000        15
+
+            accuracy                         0.8333        90
+           macro avg     0.9167    0.8333    0.8297        90
+        weighted avg     0.9167    0.8333    0.8297        90
+
+Confusion Matrix (rows=True, cols=Predicted):
+                      Placement  Examination  Assignment  Workshop  Scholarship  General Announcement
+Placement                    15            0           0         0            0                     0
+Examination                   4           11           0         0            0                     0
+Assignment                    0            0          15         0            0                     0
+Workshop                      0            0           0        15            0                     0
+Scholarship                   1            0           0         0           14                     0
+General Announcement         10            0           0         0            0                     5
+
+Note on Generalization:
+These metrics are measured on a synthetic held-out partition with unseen template groups. Synthetic dataset performance may not directly generalize to real-world college notices containing informal phrasing, typos, or regional abbreviations.

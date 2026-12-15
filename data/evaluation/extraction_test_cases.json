@@ -1,0 +1,1437 @@
+[
+  {
+    "case_id": "EX01",
+    "reference_date": "2026-12-13",
+    "notice_text": "Amazon will conduct a placement drive on 22 December 2026 at 10 AM in Seminar Hall 2. Students from CSE, ISE and ECE branches graduating in 2027 with a minimum CGPA of 7.5 and no active backlogs must register before 18 December 2026 at 5 PM via https://forms.example.com/amazon-drive. Bring your college ID card and updated resume.",
+    "expected": {
+      "deadlines": [{"type": "registration", "date": "2026-12-18", "time": "17:00"}],
+      "event_dates": [{"type": "placement", "date": "2026-12-22", "time": "10:00"}],
+      "eligibility": {
+        "minimum_cgpa": 7.5,
+        "minimum_percentage": null,
+        "graduation_batches": [2027],
+        "eligible_branches": ["CSE", "ISE", "ECE"],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": false
+      },
+      "required_actions": [
+        {"action": "Register before 18 December 2026 at 5 PM via https://forms.example.com/amazon-drive", "requirement_level": "required"},
+        {"action": "Bring your college ID card", "requirement_level": "instruction"}
+      ],
+      "required_documents": ["College ID card", "Resume"],
+      "links": ["https://forms.example.com/amazon-drive"]
+    }
+  },
+  {
+    "case_id": "EX02",
+    "reference_date": "2026-12-13",
+    "notice_text": "Submit the NLP assignment before Friday at 5 PM.",
+    "expected": {
+      "deadlines": [{"type": "assignment_submission", "date": "2026-12-18", "time": "17:00"}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Submit the NLP assignment before Friday at 5 PM", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX03",
+    "reference_date": "2026-12-13",
+    "notice_text": "The end semester examination for Computer Networks will be conducted on 21 December 2026.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [{"type": "examination", "date": "2026-12-21", "time": null}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX04",
+    "reference_date": "2026-12-13",
+    "notice_text": "A workshop on cloud computing will be conducted in Seminar Hall 2.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX05",
+    "reference_date": "2026-12-13",
+    "notice_text": "Eligible students must submit scholarship applications before 25 December 2026.",
+    "expected": {
+      "deadlines": [{"type": "application", "date": "2026-12-25", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Submit scholarship applications before 25 December 2026", "requirement_level": "required"}
+      ],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX06",
+    "reference_date": "2026-12-13",
+    "notice_text": "The college library will remain closed on Monday.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [{"type": "other", "date": "2026-12-14", "time": null}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX07",
+    "reference_date": "2026-12-13",
+    "notice_text": "Students must register before 18 December. Bring your college ID card and submit your updated resume.",
+    "expected": {
+      "deadlines": [{"type": "registration", "date": "2026-12-18", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Register before 18 December", "requirement_level": "required"},
+        {"action": "Bring your college ID card", "requirement_level": "instruction"},
+        {"action": "Submit your updated resume", "requirement_level": "instruction"}
+      ],
+      "required_documents": ["College ID card", "Resume"],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX08",
+    "reference_date": "2026-12-13",
+    "notice_text": "Do not bring electronic devices inside the examination hall. Carry your hall ticket.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Do not bring electronic devices inside the examination hall", "requirement_level": "prohibited"},
+        {"action": "Carry your hall ticket", "requirement_level": "instruction"}
+      ],
+      "required_documents": ["Hall ticket"],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX09",
+    "reference_date": "2026-12-13",
+    "notice_text": "Infosys recruitment drive for 2027 passing out batch requires CGPA >= 7.0, at least 65% in 12th, and maximum two active backlogs. Register by 19/12/2026 at 17:00.",
+    "expected": {
+      "deadlines": [{"type": "registration", "date": "2026-12-19", "time": "17:00"}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": 7.0,
+        "minimum_percentage": 65.0,
+        "graduation_batches": [2027],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": true
+      },
+      "required_actions": [
+        {"action": "Register by 19/12/2026 at 17:00", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX10",
+    "reference_date": "2026-12-13",
+    "notice_text": "Upload the DBMS mini-project report on https://lms.college.edu/submit?id=42. Deadline is December 24, 2026 at 05:00 PM.",
+    "expected": {
+      "deadlines": [{"type": "submission", "date": "2026-12-24", "time": "17:00"}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Upload the DBMS mini-project report on https://lms.college.edu/submit?id=42", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": ["https://lms.college.edu/submit?id=42"]
+    }
+  },
+  {
+    "case_id": "EX11",
+    "reference_date": "2026-12-13",
+    "notice_text": "A guest lecture on Quantum Computing will be held in the CSE Seminar Hall on 20-12-2026 at 11:00 AM.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [{"type": "workshop", "date": "2026-12-20", "time": "11:00"}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX12",
+    "reference_date": "2026-12-13",
+    "notice_text": "B.E. and B.Tech students from AIML and CSE with 8.0 CGPA and above can apply for the Bosch internship before 2026-12-28.",
+    "expected": {
+      "deadlines": [{"type": "application", "date": "2026-12-28", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": 8.0,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": ["AIML", "CSE"],
+        "eligible_semesters": [],
+        "degree_requirements": ["B.E.", "B.Tech"],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Apply for the Bosch internship before 2026-12-28", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX13",
+    "reference_date": "2026-12-13",
+    "notice_text": "7th semester students must pay the tuition fee before 22 December 2026 via https://pay.college.ac.in.",
+    "expected": {
+      "deadlines": [{"type": "payment", "date": "2026-12-22", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [7],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Pay the tuition fee before 22 December 2026 via https://pay.college.ac.in", "requirement_level": "required"}
+      ],
+      "required_documents": [],
+      "links": ["https://pay.college.ac.in"]
+    }
+  },
+  {
+    "case_id": "EX14",
+    "reference_date": "2026-12-13",
+    "notice_text": "Last date to register for the AI Hackathon is tomorrow at 6 PM. Fill the form at https://forms.gle/aihack2026.",
+    "expected": {
+      "deadlines": [{"type": "registration", "date": "2026-12-14", "time": "18:00"}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Register for the AI Hackathon is tomorrow at 6 PM", "requirement_level": "instruction"},
+        {"action": "Fill the form at https://forms.gle/aihack2026", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": ["https://forms.gle/aihack2026"]
+    }
+  },
+  {
+    "case_id": "EX15",
+    "reference_date": "2026-12-13",
+    "notice_text": "The Python workshop was conducted yesterday and all certificates were distributed.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": ["Certificates"],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX16",
+    "reference_date": "2026-12-13",
+    "notice_text": "Students who have already registered for the Wipro drive need not apply again.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX17",
+    "reference_date": "2026-12-13",
+    "notice_text": "Candidates appearing for scholarship verification must bring their Aadhaar card, marksheets, and two passport-size photographs.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Bring their Aadhaar card, marksheets, and two passport-size photographs", "requirement_level": "required"}
+      ],
+      "required_documents": ["Aadhaar card", "Marksheets", "Passport-size photographs"],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX18",
+    "reference_date": "2026-12-13",
+    "notice_text": "Please verify your semester attendance on https://erp.sit.ac.in before 16/12/2026.",
+    "expected": {
+      "deadlines": [{"type": "deadline", "date": "2026-12-16", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Verify your semester attendance on https://erp.sit.ac.in before 16/12/2026", "requirement_level": "requested"}
+      ],
+      "required_documents": [],
+      "links": ["https://erp.sit.ac.in"]
+    }
+  },
+  {
+    "case_id": "EX19",
+    "reference_date": "2026-12-13",
+    "notice_text": "M.Tech and MCA graduates of 2027 with minimum CGPA of 6.5 are eligible for the Oracle drive on 30 December 2026.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [{"type": "placement", "date": "2026-12-30", "time": null}],
+      "eligibility": {
+        "minimum_cgpa": 6.5,
+        "minimum_percentage": null,
+        "graduation_batches": [2027],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": ["M.Tech", "MCA"],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX20",
+    "reference_date": "2026-12-13",
+    "notice_text": "All students are requested to download the application form from http://college.edu/forms/schol.pdf and submit it by 29 December 2026.",
+    "expected": {
+      "deadlines": [{"type": "submission", "date": "2026-12-29", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Download the application form from http://college.edu/forms/schol.pdf", "requirement_level": "requested"},
+        {"action": "Submit it by 29 December 2026", "requirement_level": "requested"}
+      ],
+      "required_documents": ["Application forms"],
+      "links": ["http://college.edu/forms/schol.pdf"]
+    }
+  },
+  {
+    "case_id": "EX21",
+    "reference_date": "2026-12-13",
+    "notice_text": "The scholarship portal will accept renewals until 31 December 2026. Final selection interviews take place on 08 January 2027.",
+    "expected": {
+      "deadlines": [{"type": "application", "date": "2026-12-31", "time": null}],
+      "event_dates": [{"type": "placement", "date": "2027-01-08", "time": null}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX22",
+    "reference_date": "2026-12-13",
+    "notice_text": "Students from EEE, ETE and EIE branches of the 2026 and 2027 batches with zero active backlogs should attend the Texas Instruments pre-placement talk on 23 December 2026 at 2:30 PM.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [{"type": "placement", "date": "2026-12-23", "time": "14:30"}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [2026, 2027],
+        "eligible_branches": ["EEE", "ETE", "EIE"],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": false
+      },
+      "required_actions": [
+        {"action": "Attend the Texas Instruments pre-placement talk on 23 December 2026 at 2:30 PM", "requirement_level": "recommended"}
+      ],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX23",
+    "reference_date": "2026-12-13",
+    "notice_text": "Report at Computer Lab 1 by 9:00 AM on 19 December 2026 for the Operating Systems practical exam.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [{"type": "examination", "date": "2026-12-19", "time": "09:00"}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Report at Computer Lab 1 by 9:00 AM on 19 December 2026 for the Operating Systems practical exam", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX24",
+    "reference_date": "2026-12-13",
+    "notice_text": "No prior coding experience is required. Complete your workshop registration at https://events.example.org/ml/ before 17 December 2026!",
+    "expected": {
+      "deadlines": [{"type": "registration", "date": "2026-12-17", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Complete your workshop registration at https://events.example.org/ml/ before 17 December 2026", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": ["https://events.example.org/ml/"]
+    }
+  },
+  {
+    "case_id": "EX25",
+    "reference_date": "2026-12-13",
+    "notice_text": "Students must not use mobile phones inside the Main Auditorium during placement talks.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Do not use mobile phones inside the Main Auditorium during placement talks", "requirement_level": "prohibited"}
+      ],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX26",
+    "reference_date": "2026-12-13",
+    "notice_text": "The annual cultural festival will be organized in the campus quadrangle next month. Details will be shared shortly.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX27",
+    "reference_date": "2026-12-13",
+    "notice_text": "Submit Assignment 2 on Compiler Design before 20 December 2026. Also confirm your project group via https://forms.gle/cdGroup26.",
+    "expected": {
+      "deadlines": [{"type": "assignment_submission", "date": "2026-12-20", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Submit Assignment 2 on Compiler Design before 20 December 2026", "requirement_level": "instruction"},
+        {"action": "Confirm your project group via https://forms.gle/cdGroup26", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": ["https://forms.gle/cdGroup26"]
+    }
+  },
+  {
+    "case_id": "EX28",
+    "reference_date": "2026-12-13",
+    "notice_text": "Department of Mechanical Engineering is hosting a seminar on EV Batteries in Seminar Hall 1 on 27 December 2026. Open to all 5th and 6th semester students.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [{"type": "workshop", "date": "2026-12-27", "time": null}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [5, 6],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX29",
+    "reference_date": "2026-12-13",
+    "notice_text": "Candidates with CGPA 12.5 are invited to verify their records. Wait — valid eligibility is minimum CGPA of 7.25 for 2027 batch.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": 7.25,
+        "minimum_percentage": null,
+        "graduation_batches": [2027],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Verify their records", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX30",
+    "reference_date": "2026-12-13",
+    "notice_text": "Exam fee payment deadline is 23 December 2026. Students must pay the fee and upload the receipt at https://exam.sit.ac.in/receipts.",
+    "expected": {
+      "deadlines": [{"type": "payment", "date": "2026-12-23", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Pay the fee", "requirement_level": "required"},
+        {"action": "Upload the receipt at https://exam.sit.ac.in/receipts", "requirement_level": "required"}
+      ],
+      "required_documents": [],
+      "links": ["https://exam.sit.ac.in/receipts"]
+    }
+  },
+  {
+    "case_id": "EX31",
+    "reference_date": "2026-12-13",
+    "notice_text": "All 8th semester students must submit their internship completion certificates before 15 January 2027.",
+    "expected": {
+      "deadlines": [{"type": "submission", "date": "2027-01-15", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [8],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Submit their internship completion certificates before 15 January 2027", "requirement_level": "required"}
+      ],
+      "required_documents": ["Certificates"],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX32",
+    "reference_date": "2026-12-13",
+    "notice_text": "Qualcomm will visit campus on 04 January 2027. Apply before 28 December 2026 at https://careers.qualcomm.com/campus.",
+    "expected": {
+      "deadlines": [{"type": "application", "date": "2026-12-28", "time": null}],
+      "event_dates": [{"type": "placement", "date": "2027-01-04", "time": null}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Apply before 28 December 2026 at https://careers.qualcomm.com/campus", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": ["https://careers.qualcomm.com/campus"]
+    }
+  },
+  {
+    "case_id": "EX33",
+    "reference_date": "2026-12-13",
+    "notice_text": "The examination scheduled on 16 December 2026 has been postponed to 23 December 2026 due to university elections.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [{"type": "examination", "date": "2026-12-23", "time": null}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX34",
+    "reference_date": "2026-12-13",
+    "notice_text": "Cisco is hiring Software Engineers from CSE, ISE, and AIML with 8.5 CGPA and above and no active backlogs for the 2027 graduating batch.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": 8.5,
+        "minimum_percentage": null,
+        "graduation_batches": [2027],
+        "eligible_branches": ["CSE", "ISE", "AIML"],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": false
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX35",
+    "reference_date": "2026-12-13",
+    "notice_text": "Fill the feedback survey on https://forms.gle/courseFeedback26 before 19 December 2026.",
+    "expected": {
+      "deadlines": [{"type": "deadline", "date": "2026-12-19", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Fill the feedback survey on https://forms.gle/courseFeedback26 before 19 December 2026", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": ["https://forms.gle/courseFeedback26"]
+    }
+  },
+  {
+    "case_id": "EX36",
+    "reference_date": "2026-12-13",
+    "notice_text": "Students should attend the orientation on 15 December 2026 at 9:30 AM and carry their college ID card.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [{"type": "other", "date": "2026-12-15", "time": "09:30"}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Attend the orientation on 15 December 2026 at 9:30 AM", "requirement_level": "recommended"},
+        {"action": "Carry their college ID card", "requirement_level": "recommended"}
+      ],
+      "required_documents": ["College ID card"],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX37",
+    "reference_date": "2026-12-13",
+    "notice_text": "NSP Scholarship renewal applications close on 30 December 2026. Students with at least 60% marks may apply.",
+    "expected": {
+      "deadlines": [{"type": "application", "date": "2026-12-30", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": 60.0,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Apply", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX38",
+    "reference_date": "2026-12-13",
+    "notice_text": "The canteen will operate only from 8 AM to 4 PM on Saturday, 19 December 2026.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [{"type": "other", "date": "2026-12-19", "time": null}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX39",
+    "reference_date": "2026-12-13",
+    "notice_text": "Accenture is a leading IT consulting firm. Campus hiring details for 2027 batch will be updated soon.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [2027],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX40",
+    "reference_date": "2026-12-13",
+    "notice_text": "Students must upload their resume at https://placements.sit.ac.in/upload and complete profile verification no later than 21/12/2026.",
+    "expected": {
+      "deadlines": [{"type": "submission", "date": "2026-12-21", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Upload their resume at https://placements.sit.ac.in/upload", "requirement_level": "required"},
+        {"action": "Complete profile verification no later than 21/12/2026", "requirement_level": "required"}
+      ],
+      "required_documents": ["Resume"],
+      "links": ["https://placements.sit.ac.in/upload"]
+    }
+  },
+  {
+    "case_id": "EX41",
+    "reference_date": "2026-12-13",
+    "notice_text": "Check your CIE internal marks by 17 December 2026 and report errors to examcell@sit.ac.in.",
+    "expected": {
+      "deadlines": [{"type": "deadline", "date": "2026-12-17", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Report errors to examcell@sit.ac.in", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX42",
+    "reference_date": "2026-12-13",
+    "notice_text": "Eligibility: Civil and Mechanical Engineering students of 2027 batch with minimum 70% aggregate and no active backlogs.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": 70.0,
+        "graduation_batches": [2027],
+        "eligible_branches": ["CV", "ME"],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": false
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX43",
+    "reference_date": "2026-12-13",
+    "notice_text": "The Data Science bootcamp takes place on 06 January 2027 at 10 AM. Register on https://events.sit.ac.in/ds before 02 January 2027.",
+    "expected": {
+      "deadlines": [{"type": "registration", "date": "2027-01-02", "time": null}],
+      "event_dates": [{"type": "workshop", "date": "2027-01-06", "time": "10:00"}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Register on https://events.sit.ac.in/ds before 02 January 2027", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": ["https://events.sit.ac.in/ds"]
+    }
+  },
+  {
+    "case_id": "EX44",
+    "reference_date": "2026-12-13",
+    "notice_text": "All applicants must bring original marksheets, Aadhaar card, and application form for verification.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Bring original marksheets, Aadhaar card, and application form for verification", "requirement_level": "required"}
+      ],
+      "required_documents": ["Marksheets", "Aadhaar card", "Application forms"],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX45",
+    "reference_date": "2026-12-13",
+    "notice_text": "Never share your ERP password with anyone. Update your contact number before 20 December 2026.",
+    "expected": {
+      "deadlines": [{"type": "deadline", "date": "2026-12-20", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Never share your ERP password with anyone", "requirement_level": "prohibited"},
+        {"action": "Update your contact number before 20 December 2026", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX46",
+    "reference_date": "2026-12-13",
+    "notice_text": "Registration for the Cybersecurity workshop closes on next Wednesday at 4:00 PM.",
+    "expected": {
+      "deadlines": [{"type": "registration", "date": "2026-12-16", "time": "16:00"}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX47",
+    "reference_date": "2026-12-13",
+    "notice_text": "Submission of the Machine Learning assignment is due on 19 December 2026 at 11:59 PM. Late submissions will not be accepted.",
+    "expected": {
+      "deadlines": [{"type": "assignment_submission", "date": "2026-12-19", "time": "23:59"}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX48",
+    "reference_date": "2026-12-13",
+    "notice_text": "IBM campus drive registration link: https://ibm.biz/campus2027. Also join the briefing at https://meet.example.com/ibm-talk.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Join the briefing at https://meet.example.com/ibm-talk", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": ["https://ibm.biz/campus2027", "https://meet.example.com/ibm-talk"]
+    }
+  },
+  {
+    "case_id": "EX49",
+    "reference_date": "2026-12-13",
+    "notice_text": "Only CSE and ISE students of 7th semester with CGPA >= 7.75 and at most 1 active backlog are eligible for SAP Labs.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": 7.75,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": ["CSE", "ISE"],
+        "eligible_semesters": [7],
+        "degree_requirements": [],
+        "active_backlogs_allowed": true
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX50",
+    "reference_date": "2026-12-13",
+    "notice_text": "The Computer Networks mid-term test will be held on 26 December 2026 at 10:30 AM in Room 208.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [{"type": "examination", "date": "2026-12-26", "time": "10:30"}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX51",
+    "reference_date": "2026-12-13",
+    "notice_text": "Students must collect their hall ticket from the Examination Cell before 21 December 2026.",
+    "expected": {
+      "deadlines": [{"type": "deadline", "date": "2026-12-21", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Collect their hall ticket from the Examination Cell before 21 December 2026", "requirement_level": "required"}
+      ],
+      "required_documents": ["Hall ticket"],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX52",
+    "reference_date": "2026-12-13",
+    "notice_text": "Please confirm your attendance for the IEEE DevOps workshop before 18 December 2026.",
+    "expected": {
+      "deadlines": [{"type": "deadline", "date": "2026-12-18", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Confirm your attendance for the IEEE DevOps workshop before 18 December 2026", "requirement_level": "requested"}
+      ],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX53",
+    "reference_date": "2026-12-13",
+    "notice_text": "College will remain closed on 25 December 2026 on account of Christmas.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [{"type": "other", "date": "2026-12-25", "time": null}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX54",
+    "reference_date": "2026-12-13",
+    "notice_text": "Candidates for Biotechnology and Chemical Engineering (2027 batch) with minimum 6.8 CGPA may register before 29 December 2026.",
+    "expected": {
+      "deadlines": [{"type": "registration", "date": "2026-12-29", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": 6.8,
+        "minimum_percentage": null,
+        "graduation_batches": [2027],
+        "eligible_branches": ["BT", "CH"],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Register before 29 December 2026", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX55",
+    "reference_date": "2026-12-13",
+    "notice_text": "The placement cell has cancelled the pre-placement talk scheduled on 16 December 2026.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX56",
+    "reference_date": "2026-12-13",
+    "notice_text": "Parking outside the Academic Block is strictly prohibited. Wear your college ID card at all times.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Parking outside the Academic Block is strictly prohibited", "requirement_level": "prohibited"}
+      ],
+      "required_documents": ["College ID card"],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX57",
+    "reference_date": "2026-12-13",
+    "notice_text": "Submit your Scholarship renewal form by end of this month to the Accounts Office.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Submit your Scholarship renewal form by end of this month to the Accounts Office", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX58",
+    "reference_date": "2026-12-13",
+    "notice_text": "Students of IEM and AIDS branches graduating in 2028 must attend the induction session on 11 January 2027 at 11 AM.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [{"type": "other", "date": "2027-01-11", "time": "11:00"}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [2028],
+        "eligible_branches": ["IEM", "AIDS"],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Attend the induction session on 11 January 2027 at 11 AM", "requirement_level": "required"}
+      ],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX59",
+    "reference_date": "2026-12-13",
+    "notice_text": "Wipro technical assessment takes place on 22 December 2026. Registration closes on 18 December 2026 at 5 PM.",
+    "expected": {
+      "deadlines": [{"type": "registration", "date": "2026-12-18", "time": "17:00"}],
+      "event_dates": [{"type": "placement", "date": "2026-12-22", "time": null}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX60",
+    "reference_date": "2026-12-13",
+    "notice_text": "Apply for the AICTE Pragati Scholarship at https://scholarships.gov.in/ before 05 January 2027 and upload your bonafide certificate.",
+    "expected": {
+      "deadlines": [{"type": "application", "date": "2027-01-05", "time": null}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Apply for the AICTE Pragati Scholarship at https://scholarships.gov.in/ before 05 January 2027", "requirement_level": "instruction"},
+        {"action": "Upload your bonafide certificate", "requirement_level": "instruction"}
+      ],
+      "required_documents": ["Certificates"],
+      "links": ["https://scholarships.gov.in/"]
+    }
+  },
+  {
+    "case_id": "EX61",
+    "reference_date": "2026-12-13",
+    "notice_text": "Complete the Docker lab exercise and upload screenshots before 21 December 2026 at 09:00 PM.",
+    "expected": {
+      "deadlines": [{"type": "submission", "date": "2026-12-21", "time": "21:00"}],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [
+        {"action": "Complete the Docker lab exercise", "requirement_level": "instruction"},
+        {"action": "Upload screenshots before 21 December 2026 at 09:00 PM", "requirement_level": "instruction"}
+      ],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX62",
+    "reference_date": "2026-12-13",
+    "notice_text": "Department of ECE has organized an industrial visit on 07 January 2027. Interested students may contact Prof. Rao.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [{"type": "other", "date": "2027-01-07", "time": null}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX63",
+    "reference_date": "2026-12-13",
+    "notice_text": "All 5th, 6th and 7th semester B.E. students with at least 75% attendance may appear for the final examination starting on 12 January 2027.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [{"type": "examination", "date": "2027-01-12", "time": null}],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": 75.0,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [5, 6, 7],
+        "degree_requirements": ["B.E."],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  },
+  {
+    "case_id": "EX64",
+    "reference_date": "2026-12-13",
+    "notice_text": "Lost and found: A blue calculator found near Room No. 105 has been handed over to the Central Library desk.",
+    "expected": {
+      "deadlines": [],
+      "event_dates": [],
+      "eligibility": {
+        "minimum_cgpa": null,
+        "minimum_percentage": null,
+        "graduation_batches": [],
+        "eligible_branches": [],
+        "eligible_semesters": [],
+        "degree_requirements": [],
+        "active_backlogs_allowed": null
+      },
+      "required_actions": [],
+      "required_documents": [],
+      "links": []
+    }
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "benchmark_date": "2026-12-13T21:03:38+05:30",
+  "model_used": "Linear SVM",
+  "num_evaluated_notices": 36,
+  "environment": {
+    "python_version": "3.11.9",
+    "operating_system": "Windows-10-10.0.26300-SP0",
+    "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+    "cpu_logical_cores": 12,
+    "total_ram_gb": 15.33
+  },
+  "model_load_time_ms": 1138.03,
+  "warmup_time_ms": 6831.35,
+  "overall_latency": {
+    "count": 36,
+    "min_ms": 59.04,
+    "max_ms": 277.77,
+    "mean_ms": 142.97,
+    "median_ms": 131.73,
+    "p95_ms": 247.17
+  },
+  "latency_by_length_tier": {
+    "short": {
+      "count": 12,
+      "min_ms": 59.04,
+      "max_ms": 105.38,
+      "mean_ms": 79.98,
+      "median_ms": 80.01,
+      "p95_ms": 100.93
+    },
+    "medium": {
+      "count": 12,
+      "min_ms": 96.53,
+      "max_ms": 145.93,
+      "mean_ms": 127.28,
+      "median_ms": 131.73,
+      "p95_ms": 144.89
+    },
+    "long": {
+      "count": 12,
+      "min_ms": 170.82,
+      "max_ms": 277.77,
+      "mean_ms": 221.64,
+      "median_ms": 223.49,
+      "p95_ms": 266.93
+    }
+  },
+  "average_input_chars": 313.9
+}
