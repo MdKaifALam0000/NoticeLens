@@ -4,6 +4,7 @@ from functools import lru_cache
 import re
 import unicodedata
 
+import nltk
 from nltk.corpus import stopwords
 from nltk.stem import WordNetLemmatizer
 from nltk.tokenize import RegexpTokenizer
@@ -34,11 +35,15 @@ def _get_stopwords() -> frozenset[str]:
     """Load NLTK English stopwords while preserving meaningful negation terms."""
     try:
         base_stopwords = set(stopwords.words("english"))
-    except LookupError as exc:
-        raise RuntimeError(
-            "NLTK 'stopwords' corpus is not installed. "
-            "Run: python -m nltk.downloader stopwords wordnet omw-1.4"
-        ) from exc
+    except LookupError:
+        nltk.download("stopwords", quiet=True)
+        try:
+            base_stopwords = set(stopwords.words("english"))
+        except LookupError as exc:
+            raise RuntimeError(
+                "NLTK 'stopwords' corpus is not installed. "
+                "Run: python -m nltk.downloader stopwords wordnet omw-1.4"
+            ) from exc
     return frozenset(base_stopwords - set(NEGATION_WORDS))
 
 
@@ -48,11 +53,16 @@ def _get_lemmatizer() -> WordNetLemmatizer:
     lemmatizer = WordNetLemmatizer()
     try:
         lemmatizer.lemmatize("notices")
-    except LookupError as exc:
-        raise RuntimeError(
-            "NLTK WordNet corpora are not installed. "
-            "Run: python -m nltk.downloader stopwords wordnet omw-1.4"
-        ) from exc
+    except LookupError:
+        nltk.download("wordnet", quiet=True)
+        nltk.download("omw-1.4", quiet=True)
+        try:
+            lemmatizer.lemmatize("notices")
+        except LookupError as exc:
+            raise RuntimeError(
+                "NLTK WordNet corpora are not installed. "
+                "Run: python -m nltk.downloader stopwords wordnet omw-1.4"
+            ) from exc
     return lemmatizer
 
 
